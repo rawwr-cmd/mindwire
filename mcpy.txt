@@ -1,0 +1,146 @@
+🥇 Popular & Useful MCP Servers (What you can actually use)
+📁 Filesystem MCP Server
+
+Lets an AI read, write, search, and manage files on your system
+
+Great for AI helpers that need access to your code, documents, notes, logs, etc.
+
+🗃️ Database MCP Servers
+
+Servers that expose database access to models, e.g.:
+
+Postgres MCP
+
+Supabase MCP
+These let the AI query & update structured data securely.
+
+📦 API / Web Service MCP Servers
+
+Wrap external services so AI can invoke them via MCP:
+
+Examples:
+
+GitHub MCP — access repos, issues, PRs
+
+Notion MCP — work with Notion databases/pages
+
+Slack / Gmail MCP — send messages or emails
+
+Firebase / Vercel MCP — interact with backend platforms
+
+These turn everyday APIs into MCP tools.
+
+🔍 Search / Web MCP Servers
+
+Expose search and crawl capabilities
+
+Let AI fetch live info from the web
+Servers like:
+
+Search1API
+
+Web crawling MCPs
+help models “look up” external facts.
+
+🧠 Rube MCP Server
+
+Connects MCP clients to 500+ apps (e.g., Gmail, Slack, GitHub, Notion)
+
+Great all-in-one bridge for action-oriented tasks (email, tasks, notifications)
+
+🛠️ IDE / Code MCP Servers
+
+These expose code tools:
+
+Next.js DevTools MCP
+
+Playwright MCP (for test execution)
+
+XcodeBuild MCP (build/test tooling)
+
+These help AI operate on your codebase or run tests.
+
+🧑‍💻 MCP Servers in Community Repos
+
+There are community collections of servers you can install or extend:
+
+📌 Reference MCP Servers Repo
+
+Includes example servers and tools frameworks to build your own.
+
+MCP-Agent (agent framework)
+
+CLI host app
+
+SDK integrations
+
+This is ideal if you want custom tool bindings.
+
+🛠 MCP Server Platforms & Toolkits
+🟪 Docker MCP Toolkit
+
+Use Docker to containerize and expose MCP servers safely (e.g., for dev tools, system commands).
+
+This setup is excellent if you are building a complete AI workflow that interacts with developer infrastructure.
+
+📍 Where MCP servers are used today
+
+MCP is supported by several AI clients such as:
+
+Claude Desktop (deep local integration)
+
+Zed editor (code editor with MCP features)
+
+Sourcegraph Cody (AI code assistant via MCP)
+
+And you can connect custom remote MCP servers via clients like Claude.
+
+📌 How to choose MCP servers
+
+👉 If you want AI to operate on your codebase:
+
+Filesystem MCP
+
+Next.js DevTools MCP
+
+Playwright MCP
+
+👉 If you want general application automation:
+
+Rube MCP (multi-service)
+
+GitHub / Notion / Gmail MCP
+
+👉 If you need real-world data access:
+
+Database MCP (Postgres / Supabase)
+
+Search / web MCP
+
+🧠 MCP Server Categories at a glance
+Category	What it does
+Filesystem MCP	File access (read/write/search)
+DB MCP	Databases as tools
+API MCP	External apps/services
+Search MCP	Fetch web data
+IDE/Dev MCP	Build/test code
+Multi-Service MCP	Rube-style action server
+⚙️ Next steps (if you want to use MCP)
+
+Pick a client (e.g., Claude Desktop) that supports MCP.
+
+Connect to an MCP server (local or remote).
+
+Configure resources/tools you want exposed.
+
+Start interacting via your AI assistant.
+
+If you want, I can show:
+
+how to set up a local MCP server step-by-step
+
+how to connect Claude Desktop to an MCP server
+
+which MCP servers fit your exact use case
+
+Just tell me what you want to build next! 🚀
